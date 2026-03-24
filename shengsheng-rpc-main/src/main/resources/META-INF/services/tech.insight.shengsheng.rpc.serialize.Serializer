@@ -1,0 +1,2 @@
+tech.insight.shengsheng.rpc.serialize.JsonSerializer
+tech.insight.shengsheng.rpc.serialize.HessianSerializer

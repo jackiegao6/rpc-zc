@@ -1,0 +1,2 @@
+tech.insight.shengsheng.rpc.compress.NoneCompression
+tech.insight.shengsheng.rpc.compress.GzipCompression
